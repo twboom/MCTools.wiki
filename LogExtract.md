@@ -9,3 +9,9 @@ The display section is for toggling certain elements for a line. For instance, t
 
 ## Filter
 The filter will allow you to ignore the lines you don't want to see. This might be the 'Info' lines.
+The options to filter are:
+* Initiator (Main, Server Tread, etc.), it gets the options *from* your logs.
+* Type (Info, Warn, Fatal), it gets the options *from* your logs.
+* Contains, typical search function, only searches in content.
+* User, searches for user, type username, UUID (with or without dashes) and get all matching results (for username or UUID).
+For example, if you search for `TWBoom`, you get the results for `TWBoom`, the UUID and the UUID without dashes.
